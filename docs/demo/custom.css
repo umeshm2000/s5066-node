@@ -1,0 +1,38 @@
+.reveal {
+  font-size: 30px;
+}
+
+.reveal section {
+  text-align: left;
+}
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+  text-transform: none;
+}
+
+.reveal table {
+  font-size: 0.65em;
+  width: 100%;
+  table-layout: fixed;
+}
+
+.reveal th,
+.reveal td {
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  vertical-align: top;
+}
+
+.reveal pre code {
+  font-size: 0.55em;
+  line-height: 1.2;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.reveal .mermaid {
+  font-size: 0.8em;
+}
